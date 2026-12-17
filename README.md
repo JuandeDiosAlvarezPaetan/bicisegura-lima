@@ -1,9 +1,43 @@
-# BiciSegura Lima
-Proyecto de Computacion
-Frontend web que muestra a los ciclistas de Lima las ciclovías según su estado, las zonas de riesgo reportadas por la comunidad y los estacionamientos seguros cercanos. Demo académica con datos simulados.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/portada-dark.svg">
+  <img src="docs/portada-light.svg" alt="BiciSegura Lima: mapa de ciclovías, riesgos y estacionamientos" width="100%">
+</picture>
 
-- **Solución desplegada:** https://TU-USUARIO.github.io/bicisegura-lima/
-- **Tecnologías:** HTML, CSS y JavaScript, Leaflet + OpenStreetMap, Jest, ESLint, GitHub Actions y GitHub Pages.
+# BiciSegura Lima
+
+[![CI/CD](https://github.com/JuandeDiosAlvarezPaetan/bicisegura-lima/actions/workflows/ci-cd.yml/badge.svg?branch=main)](https://github.com/JuandeDiosAlvarezPaetan/bicisegura-lima/actions/workflows/ci-cd.yml)
+
+Mapa web para ciclistas de Lima: muestra el estado de las ciclovías, las zonas con incidentes y los estacionamientos cercanos. Proyecto académico con datos simulados.
+
+**[Abrir el mapa](https://juandediosalvarezpaetan.github.io/bicisegura-lima/)**
+
+![Mapa de Lima con ciclovías por estado, incidentes y estacionamientos](docs/mapa.jpg)
+
+## Objetivos
+
+- Ayudar a elegir una ruta según el estado de la ciclovía y los incidentes de la zona.
+- Permitir que cada ciclista reporte un problema desde el mapa.
+- Practicar un flujo de entrega completo: pruebas, análisis de seguridad y despliegue automático.
+
+## Funcionalidades
+
+- Ciclovías coloreadas según su estado: bueno, regular o malo.
+- Reporte de robos, accidentes, vías invadidas y tramos en mal estado.
+- Nivel de riesgo por zona, según los incidentes validados en un radio de 300 m.
+- Búsqueda de estacionamientos a menos de 500 m, ordenados por distancia (fórmula de Haversine).
+
+## Tecnologías
+
+| Área | Herramientas |
+| --- | --- |
+| Interfaz | HTML, CSS, JavaScript, Leaflet, OpenStreetMap |
+| Pruebas y calidad | Jest (17 pruebas), ESLint |
+| Seguridad | CodeQL, gitleaks, npm audit, Dependabot |
+| Entrega | GitHub Actions, GitHub Pages |
+
+## Alcance actual
+
+No hay backend: los reportes se guardan en el navegador de cada usuario (`localStorage`) y no se comparten. Las ciclovías, incidentes y estacionamientos iniciales son datos de ejemplo.
 
 ## Estructura
 
